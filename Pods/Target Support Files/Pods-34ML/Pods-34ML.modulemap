@@ -1,0 +1,6 @@
+framework module Pods_34ML {
+  umbrella header "Pods-34ML-umbrella.h"
+
+  export *
+  module * { export * }
+}
